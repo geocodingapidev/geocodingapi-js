@@ -1,0 +1,53 @@
+{
+  "name": "geocodingapi",
+  "version": "0.1.0",
+  "description": "Official zero-dependency TypeScript/JavaScript SDK for GeocodingAPI.dev — forward geocoding, reverse geocoding, address autocomplete, batch geocoding, and OpenStreetMap POI search.",
+  "license": "MIT",
+  "author": "Abi Pal <abipal@geocodingapi.dev> (https://www.geocodingapi.dev)",
+  "homepage": "https://www.geocodingapi.dev/docs",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/geocodingapidev/geocodingapi-js.git"
+  },
+  "bugs": {
+    "url": "https://github.com/geocodingapidev/geocodingapi-js/issues"
+  },
+  "type": "module",
+  "main": "./dist/mod.js",
+  "types": "./dist/mod.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/mod.d.ts",
+      "default": "./dist/mod.js"
+    }
+  },
+  "files": [
+    "dist/",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && node --test ./test/sdk.test.mjs",
+    "prepublishOnly": "npm test"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2"
+  },
+  "keywords": [
+    "geocoding",
+    "reverse-geocoding",
+    "autocomplete",
+    "typeahead",
+    "openstreetmap",
+    "places",
+    "geojson",
+    "geospatial",
+    "typescript",
+    "geocodingapi"
+  ]
+}
