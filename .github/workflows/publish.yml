@@ -16,7 +16,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: npx jsr@latest publish
+      - run: npx jsr@latest publish --allow-dirty
 
   publish-npm:
     runs-on: ubuntu-latest
